@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chandan | Portfolio</title>
+  <meta name="description"
+    content="Chandan - Front-end Developer specializing in modern web experiences, AI, and ML technologies">
+  <meta name="keywords" content="frontend developer, web developer, AI, ML, portfolio, Chandan">
+  <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/000000/source-code.png">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body id="top">
+  <!-- Background Atmosphere (Pastel Blobs) -->
+  <div class="background-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Initial loading animation -->
+  <div class="loading-screen">
+    <div class="logo-container">
+      <div class="logo-animation">
+        <span class="medical-icon"><i class="fas fa-heartbeat"></i></span>
+      </div>
+      <p class="loading-text">Loading<span class="dot-animation"></span></p>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="logo">
+      <span><i class="fas fa-user-md"></i></span> Dr. Rupa Kumari
+    </div>
+    <nav class="nav-links">
+      <a href="#top" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#project" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#timeline" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#" class="nav-btn" id="resume-btn">Resume</a>
+    </nav>
+    <div class="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <section class="hero-section">
+    <div class="container">
+      <div class="profile-text" data-aos="fade-right" data-aos-duration="1000">
+        <span class="greeting">Hello, I'm</span>
+        <h1><span class="highlight">Dr.Rupa</span></h1>
+        <h2>General and laparoscopic surgeon</h2>
+        <p class="hero-description">
+          I am a dedicated <strong>Senior Resident</strong> and <strong>Master of General Surgery (MS)</strong> with a
+          strong
+          commitment to saving lives and improving patient outcomes through skilled surgical practice and compassionate
+          care.
+
+        </p>
+        <div class="cta-buttons">
+          <a href="#project" class="primary-btn">View My Work</a>
+          <a href="#contact" class="secondary-btn">Let's Talk</a>
+        </div>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/rupa-kumari-241a4a3a4/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+
+          <a href="https://www.instagram.com/rupakumari3854?igsh=dWxhMzJqcjluOXFw" aria-label="Instagram"
+            title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:rupa9708@gmail.com" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="profile" data-aos="fade-left" data-aos-duration="1000">
+        <div class="profile-image-container">
+          <img src="profile.jpeg" alt="Dr. Rupa Kumari" id="profile-picture" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up">About <span class="highlight">Me</span></h2>
+      <div class="about-content">
+        <div class="about-text" data-aos="fade-right" data-aos-delay="100">
+          <p>
+            I am a dedicated <strong>Senior Resident</strong> and <strong>Master of Surgery (MS)</strong> with a strong
+            commitment to saving lives and improving patient outcomes through skilled surgical practice and
+            compassionate care.
+
+          </p>
+          <p>
+            With extensive training in general surgery and emergency medicine, I am experienced in diagnosing complex
+            conditions and performing life-saving procedures. My focus is on clinical precision, patient safety, and
+            continuous learning in the ever-evolving field of medical science.
+          </p>
+          <p>
+            Beyond the operating room, I am passionate about medical research, mentoring junior residents, and
+            contributing to community health initiatives.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label"><i class="fas fa-user-md"></i> Title:</span>
+              <span class="detail-value">Senior Resident (MS Surgery)</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label"><i class="fas fa-map-marker-alt"></i> Location:</span>
+              <span class="detail-value">Patna, Bihar, India</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label"><i class="fas fa-graduation-cap"></i> Education:</span>
+              <span class="detail-value">MBBS, Master of Surgery (MS)</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats" data-aos="fade-left" data-aos-delay="200">
+          <div class="stat-item">
+            <div class="stat-number">100+</div>
+            <div class="stat-label">Surgeries Assisted</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">3+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Patients Treated</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-section" id="expertise">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up">Clinical <span class="highlight">Expertise</span></h2>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Areas of specialization and medical focus</p>
+
+      <div class="projects">
+        <!-- Area 1: General Surgery -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-image-container">
+                <img src="general_surgery.png" alt="General Surgery" class="project-image" />
+              </div>
+              <div class="card-info">
+                <h3>General Surgery</h3>
+                <p>Advanced Surgical Procedures</p>
+                <div class="tech-stack">
+                  <span class="tech-tag">Laparoscopy</span>
+                  <span class="tech-tag">Appendectomy</span>
+                  <span class="tech-tag">Hernia Repair</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <h3>General Surgery</h3>
+                <p>
+                  Specializing in a wide range of surgical procedures including appendectomies, hernia repairs, and
+                  gallbladder removals. Utilizing both open and laparoscopic techniques to ensure minimal recovery time
+                  and optimal patient outcomes.
+                </p>
+                <div class="project-links">
+                  <a href="#contact" class="project-link"><i class="fas fa-calendar-check"></i> Book Consultation</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Area 2: Emergency & Trauma -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-image-container">
+                <img src="emergency_care.png" alt="Emergency Medicine" class="project-image" />
+              </div>
+              <div class="card-info">
+                <h3>Emergency & Trauma</h3>
+                <p>Critical Care Management</p>
+                <div class="tech-stack">
+                  <span class="tech-tag">Trauma</span>
+                  <span class="tech-tag">Acute Care</span>
+                  <span class="tech-tag">ER</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <h3>Emergency & Trauma</h3>
+                <p>
+                  Expertise in managing acute medical emergencies and trauma cases. Skilled in rapid assessment,
+                  stabilization, and surgical intervention for critical patients in high-pressure environments.
+                </p>
+                <div class="project-links">
+                  <a href="#contact" class="project-link"><i class="fas fa-info-circle"></i> Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Area 3: Patient Care -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-image-container">
+                <img src="patient_care.png" alt="Patient Care" class="project-image" />
+              </div>
+              <div class="card-info">
+                <h3>Patient Care</h3>
+                <p>Holistic Medical Treatment</p>
+                <div class="tech-stack">
+                  <span class="tech-tag">Diagnosis</span>
+                  <span class="tech-tag">Counseling</span>
+                  <span class="tech-tag">Recovery</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <h3>Patient Care</h3>
+                <p>
+                  Committed to providing compassionate Pre and Post-operative care. Focusing on comprehensive patient
+                  education, symptom management, and long-term recovery strategies to ensure holistic well-being.
+                </p>
+                <div class="project-links">
+                  <a href="#contact" class="project-link"><i class="fas fa-user-md"></i> Contact</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Area 4: Medical Research -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-image-container">
+                <img src="medical_research.png" alt="Medical Research" class="project-image" />
+              </div>
+              <div class="card-info">
+                <h3>Medical Research</h3>
+                <p>Advancing Surgical Science</p>
+                <div class="tech-stack">
+                  <span class="tech-tag">Clinical Trials</span>
+                  <span class="tech-tag">Publications</span>
+                  <span class="tech-tag">Innovation</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <h3>Medical Research</h3>
+                <p>
+                  Actively involved in clinical research to advance surgical techniques and outcomes. Contributing to
+                  medical literature and staying updated with the latest technological advancements in the field of
+                  surgery.
+                </p>
+                <div class="project-links">
+                  <a href="#" class="project-link"><i class="fas fa-book-medical"></i> View Publications</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view-more-container" data-aos="fade-up">
+        <a href="#contact" class="view-more-btn">
+          Schedule an Appointment <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up">Professional <span class="highlight">Skills</span></h2>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Medical Expertise and Qualifications</p>
+
+      <div class="skills-wrapper">
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+          <h3>Surgical Procedures</h3>
+          <div class="skills-grid">
+            <div class="skill">
+              <i class="fas fa-notes-medical"></i>
+              <p>General Surgery</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-procedures"></i>
+              <p>Laparoscopy</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-heartbeat"></i>
+              <p>Trauma Care</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-cut"></i>
+              <p>Incision</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-plus-square"></i>
+              <p>Appendectomy</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+          <h3>Clinical Skills</h3>
+          <div class="skills-grid">
+            <div class="skill">
+              <i class="fas fa-user-md"></i>
+              <p>Diagnosis</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-hospital-user"></i>
+              <p>Patient Care</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-first-aid"></i>
+              <p>Emergency</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-file-medical-alt"></i>
+              <p>Treatment Planning</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+          <h3>Core Competencies</h3>
+          <div class="skills-grid">
+            <div class="skill">
+              <i class="fas fa-brain"></i>
+              <p>Critical Thinking</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-users"></i>
+              <p>Team Leadership</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-hands-helping"></i>
+              <p>Compassion</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-chalkboard-teacher"></i>
+              <p>Mentoring</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="500">
+          <h3>Certifications & Tools</h3>
+          <div class="skills-grid">
+            <div class="skill">
+              <i class="fas fa-certificate"></i>
+              <p>MBBS</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-award"></i>
+              <p>MS Surgery</p>
+            </div>
+            <div class="skill">
+              <i class="fas fa-stethoscope"></i>
+              <p>Diagnostics</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="timeline-section" id="timeline">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up">Professional <span class="highlight">Journey</span></h2>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+        Education, training, and surgical experience
+      </p>
+
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="timeline-date">MBBS</div>
+          <div class="timeline-content">
+            <h3>Bachelor of Medicine & Surgery</h3>
+            <p>
+              Completed MBBS from JLNMCH, Bhagalpur, gaining strong clinical foundations in patient care,
+              diagnostics, and emergency medicine.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+          <div class="timeline-date">MS</div>
+          <div class="timeline-content">
+            <h3>MS – General Surgery</h3>
+            <p>
+              Completed MS in General Surgery from DMCH, Darbhanga with extensive hands-on exposure
+              to emergency surgery, trauma care, and perioperative management.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+          <div class="timeline-date">Experience</div>
+          <div class="timeline-content">
+            <h3>Surgical & Emergency Care Practice</h3>
+            <p>
+              Performed independent procedures including appendectomy, hernia repair, wound management,
+              and assisted in advanced laparoscopic and emergency surgeries in high-volume clinical settings.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="testimonials-section">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up">Client <span class="highlight">Testimonials</span></h2>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">What people say about my work</p>
+
+      <div class="testimonials-container">
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="200">
+          <div class="testimonial-content">
+            <p>"I was extremely anxious before my treatment, but the doctor explained everything clearly and patiently.
+              The care I received before and after the procedure was excellent, and my recovery was smooth.
+              I felt safe and genuinely well cared for throughout."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-info">
+              <h4>Patient Name Withheld</h4>
+              <p>Post-Surgical Patient</p>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up">Get In <span class="highlight">Touch</span></h2>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Let's discuss your project or just say hello
+      </p>
+
+      <div class="contact-wrapper">
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="200">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-detail">
+              <h3>Location</h3>
+              <p>Kankarbagh, Patna, Bihar</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-detail">
+              <h3>Email</h3>
+              <p>rupa9708@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-detail">
+              <h3>Phone</h3>
+              <p>+91 6203409193</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/rupa-kumari-241a4a3a4/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/rupakumari3854?igsh=dWxhMzJqcjluOXFw" title="Instagram"><i
+                class="fab fa-instagram"></i></a>
+            <a href="mailto:rupa9708@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-container" data-aos="fade-left" data-aos-delay="300">
+          <form class="contact-form" action="mailto:rupa9708@gmail.com" method="post" enctype="text/plain"
+            id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your Email" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Subject" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span>Developed by </span> Chandan
+        </div>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/rupa-kumari-241a4a3a4/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.instagram.com/rupakumari3854?igsh=dWxhMzJqcjluOXFw" aria-label="Instagram"><i
+              class="fab fa-instagram"></i></a>
+          <a href="mailto:rupa9708@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dr. Rupa Kumari. All rights reserved.</p>
+        <p>Dedicated to Excellence in Medical Care</p>
+      </div>
+    </div>
+
+    <a href="#top" class="go-top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+  </footer>
+
+  <!-- Modal for displaying resume with zoom and download options -->
+  <div class="resume-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>My Resume</h3>
+        <button class="modal-close"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="modal-body">
+        <div class="resume-options">
+          <div class="resume-preview">
+            <iframe src="Rupa_resume.pdf" title="Resume Preview"></iframe>
+          </div>
+          <div class="resume-actions">
+            <a href="Rupa_resume.pdf" class="resume-btn" download>
+              <i class="fas fa-download"></i> Download Resume
+            </a>
+            <a href="Rupa_resume.pdf" class="resume-btn" target="_blank">
+              <i class="fas fa-external-link-alt"></i> Open in New Tab
+            </a>
+            <div class="resume-share">
+              <p>Share My Resume:</p>
+              <div class="share-buttons">
+                <a href="https://www.linkedin.com/in/rupa-kumari-241a4a3a4/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                  class="share-btn" title="Share on LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:rupa9708@gmail.com?subject=Check%20out%20Dr.%20Rupa%20Kumari's%20Resume&body=I%20found%20this%20impressive%20resume%20and%20wanted%20to%20share%20it%20with%20you."
+                  class="share-btn" title="Share via Email"><i class="fas fa-envelope"></i></a>
+                <a href="#" class="share-btn" title="Copy Link"><i class="fas fa-link"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal-overlay"></div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
